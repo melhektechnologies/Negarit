@@ -1,6 +1,7 @@
 'use client'
 
 import Image from 'next/image'
+import type { ReactNode } from 'react'
 import { useLanguage } from '@/components/language-provider'
 import { cn } from '@/lib/utils'
 
@@ -9,15 +10,18 @@ type PageHeaderProps = {
   title: string
   altTitle?: string
   lead?: string
+  aside?: ReactNode
 }
 
-export function PageHeader({ eyebrow, title, altTitle, lead }: PageHeaderProps) {
+export function PageHeader({ eyebrow, title, altTitle, lead, aside }: PageHeaderProps) {
   const { lang } = useLanguage()
   return (
     <section className="relative overflow-hidden border-b border-ink/15 bg-paper-deep text-ink">
-      <Image src="/images/negarit-engraving.svg" alt="" aria-hidden="true" width={520} height={520} unoptimized
-        className="pointer-events-none absolute -top-24 -right-32 hidden w-[30rem] opacity-20 lg:block" />
-      <div className="relative mx-auto w-full max-w-6xl px-5 pt-12 pb-14 sm:px-8 sm:pt-16 sm:pb-20">
+      {!aside && <Image src="/images/negarit-engraving.svg" alt="" aria-hidden="true" width={520} height={520} unoptimized
+        className="pointer-events-none absolute -top-24 -right-32 hidden w-[30rem] opacity-20 lg:block" />}
+      <div className={cn('relative mx-auto w-full max-w-6xl px-5 pt-12 pb-14 sm:px-8 sm:pt-16 sm:pb-20',
+        aside && 'grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-center lg:gap-16')}>
+        <div>
         <p className="reveal eyebrow flex items-center gap-3 text-muted-foreground">
           <span aria-hidden="true" className="h-0.5 w-9 bg-orange" />{eyebrow}
         </p>
@@ -30,6 +34,8 @@ export function PageHeader({ eyebrow, title, altTitle, lead }: PageHeaderProps) 
           style={{ animationDelay: '110ms' }}>{altTitle}</p>}
         {lead && <p className="reveal mt-6 max-w-2xl text-[1.08rem] text-muted-foreground"
           style={{ animationDelay: '140ms' }}>{lead}</p>}
+        </div>
+        {aside}
       </div>
     </section>
   )

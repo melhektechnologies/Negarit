@@ -10,7 +10,7 @@ export function InsightsSection() {
   const { articles } = t.pages.insights
 
   return (
-    <section className="bg-background">
+    <section id="home-insights" className="scroll-mt-20 bg-background">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-12 lg:gap-16 lg:py-24">
         <div className="lg:col-span-5">
           <p className="eyebrow text-muted-foreground">{t.insights.eyebrow}</p>

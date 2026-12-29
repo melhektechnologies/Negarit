@@ -40,7 +40,7 @@ export function ServicesSection() {
   }
 
   return (
-    <section className="bg-ink text-paper">
+    <section id="home-services" className="scroll-mt-20 bg-ink text-paper">
       <div className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 sm:py-20 lg:py-24">
         <div className="flex flex-wrap items-end justify-between gap-5 border-t border-paper/25 pt-6">
           <div>

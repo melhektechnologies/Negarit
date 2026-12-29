@@ -1,6 +1,7 @@
 'use client'
 
 import { ContactBand } from '@/components/contact-band'
+import { ContentsStrip } from '@/components/home/contents-strip'
 import { Hero } from '@/components/home/hero'
 import { InsightsSection } from '@/components/home/insights-section'
 import { ProfileSection } from '@/components/home/profile-section'
@@ -10,6 +11,7 @@ export function HomeView() {
   return (
     <main id="main" tabIndex={-1} className="outline-none">
       <Hero />
+      <ContentsStrip />
       <ServicesSection />
       <ProfileSection />
       <InsightsSection />

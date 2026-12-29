@@ -69,6 +69,7 @@ export type Dictionary = {
   }
   hero: {
     eyebrow: string
+    contents: string
     title: string
     intro: string
     primary: string
@@ -214,6 +215,7 @@ const en: Dictionary = {
   },
   hero: {
     eyebrow: 'NEGARIT Legal Service',
+      contents: 'On this page',
     title: 'Legal support with clarity and purpose',
     intro:
       'NEGARIT Legal Service provides a starting point for individuals and businesses seeking professional legal support. Explore the service areas, learn about the professional behind NEGARIT, or get in touch to discuss an initial inquiry.',
@@ -476,6 +478,7 @@ const am: Dictionary = {
   },
   hero: {
     eyebrow: 'ነጋሪት የህግ አገልግሎት',
+      contents: 'በዚህ ገጽ',
     title: 'በግልጽነትና በታሰበ ግብ የህግ ድጋፍ',
     intro:
       'ነጋሪት የህግ አገልግሎት ሙያዊ የህግ ድጋፍ ለሚፈልጉ ግለሰቦችና ንግዶች መነሻ ነጥብ ይሰጣል። የአገልግሎት መስኮቹን ይመልከቱ፣ ከነጋሪት ጀርባ ስላለው ባለሙያ ይወቁ፣ ወይም ስለ መጀመሪያ ጥያቄዎ ለመወያየት ያግኙን።',

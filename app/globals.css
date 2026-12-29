@@ -263,30 +263,6 @@ html[lang='am'] {
     transform: rotate(4deg);
   }
 
-  .profile-print {
-    padding: 0.6rem;
-    background: #ddd3c1;
-    color: var(--ink);
-  }
-
-  .profile-print-inner {
-    display: flex;
-    min-height: clamp(15rem, 27vw, 24rem);
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 1.5rem;
-    padding: clamp(1.1rem, 2.5vw, 2rem);
-    border: 1px solid rgb(20 19 15 / 32%);
-    background-image: repeating-linear-gradient(90deg, transparent 0 15px, rgb(20 19 15 / 5%) 15px 16px);
-  }
-
-  .profile-print-name {
-    max-width: 100%;
-    font-size: clamp(2.5rem, 5vw, 5rem);
-    overflow-wrap: anywhere;
-  }
-
   @media (min-width: 1024px) {
     .service-tab-title {
       font-family: var(--display-stack);

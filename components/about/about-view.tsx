@@ -5,6 +5,7 @@ import { ExperienceSection } from '@/components/about/experience-section'
 import { ContactBand } from '@/components/contact-band'
 import { useLanguage } from '@/components/language-provider'
 import { PageHeader } from '@/components/page-header'
+import { ProfilePortrait } from '@/components/profile-portrait'
 
 export function AboutView() {
   const { t } = useLanguage()
@@ -17,6 +18,7 @@ export function AboutView() {
         title={hero.title}
         altTitle={hero.altTitle}
         lead={hero.lead}
+        aside={<ProfilePortrait name={hero.title} eager />}
       />
       <EducationSection />
       <ExperienceSection />
